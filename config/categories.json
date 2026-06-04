@@ -1,0 +1,7 @@
+{
+  "Finance": ["invoice", "payment", "gst", "amount"],
+  "Resume": ["skills", "education", "experience", "projects"],
+  "Medical": ["patient", "diagnosis", "treatment", "prescription"],
+  "Legal": ["agreement", "contract", "party", "signature"],
+  "Research": ["abstract", "methodology", "results", "conclusion"]
+}

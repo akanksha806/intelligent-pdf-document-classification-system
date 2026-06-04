@@ -1,0 +1,71 @@
+2026-06-04 03:55:29,292 - invoice.pdf -> Finance
+2026-06-04 03:55:29,609 - legal_agreement.pdf -> Legal
+2026-06-04 03:55:29,895 - medical_report.pdf -> Medical
+2026-06-04 03:55:30,339 - research_report.pdf -> Research
+2026-06-04 03:55:30,491 - resume.pdf -> Resume
+2026-06-04 04:00:34,405 - invoice.pdf -> Finance
+2026-06-04 04:00:34,784 - legal_agreement.pdf -> Legal
+2026-06-04 04:00:35,053 - medical_report.pdf -> Medical
+2026-06-04 04:00:35,536 - research_report.pdf -> Research
+2026-06-04 04:00:35,699 - resume.pdf -> Resume
+2026-06-04 04:03:26,485 - invoice.pdf -> Finance
+2026-06-04 04:03:26,822 - legal_agreement.pdf -> Legal
+2026-06-04 04:03:27,109 - medical_report.pdf -> Medical
+2026-06-04 04:03:27,608 - research_report.pdf -> Research
+2026-06-04 04:03:27,772 - resume.pdf -> Resume
+2026-06-04 04:07:42,606 - invoice.pdf -> Finance
+2026-06-04 04:07:42,946 - legal_agreement.pdf -> Legal
+2026-06-04 04:07:43,183 - medical_report.pdf -> Medical
+2026-06-04 04:07:43,667 - research_report.pdf -> Research
+2026-06-04 04:07:43,823 - resume.pdf -> Resume
+2026-06-04 04:09:59,712 - invoice.pdf -> Finance
+2026-06-04 04:10:00,106 - legal_agreement.pdf -> Legal
+2026-06-04 04:10:00,371 - medical_report.pdf -> Medical
+2026-06-04 04:10:00,860 - research_report.pdf -> Research
+2026-06-04 04:10:01,046 - resume.pdf -> Resume
+2026-06-04 04:14:36,382 - invoice.pdf -> Finance
+2026-06-04 04:14:36,749 - legal_agreement.pdf -> Legal
+2026-06-04 04:14:37,013 - medical_report.pdf -> Medical
+2026-06-04 04:14:37,501 - research_report.pdf -> Research
+2026-06-04 04:14:37,663 - resume.pdf -> Resume
+2026-06-04 04:24:20,456 - invoice.pdf -> Finance
+2026-06-04 04:24:20,796 - legal_agreement.pdf -> Legal
+2026-06-04 04:24:21,052 - medical_report.pdf -> Medical
+2026-06-04 04:24:21,528 - research_report.pdf -> Research
+2026-06-04 04:24:21,707 - resume.pdf -> Resume
+2026-06-04 04:27:37,512 - invoice.pdf -> Finance
+2026-06-04 04:27:37,841 - legal_agreement.pdf -> Legal
+2026-06-04 04:27:38,131 - medical_report.pdf -> Medical
+2026-06-04 04:27:38,633 - research_report.pdf -> Research
+2026-06-04 04:27:38,795 - resume.pdf -> Resume
+2026-06-04 08:14:09,220 - invoice.pdf -> Finance
+2026-06-04 08:14:09,518 - legal_agreement.pdf -> Legal
+2026-06-04 08:14:09,754 - medical_report.pdf -> Medical
+2026-06-04 08:14:10,221 - research_report.pdf -> Research
+2026-06-04 08:14:10,391 - resume.pdf -> Resume
+2026-06-04 08:17:54,566 - invoice.pdf -> Finance
+2026-06-04 08:17:54,928 - legal_agreement.pdf -> Legal
+2026-06-04 08:17:55,375 - medical_report.pdf -> Medical
+2026-06-04 08:17:55,867 - research_report.pdf -> Research
+2026-06-04 08:17:56,029 - resume.pdf -> Resume
+2026-06-04 08:31:07,420 - invoice.pdf -> Finance
+2026-06-04 08:31:07,742 - legal_agreement.pdf -> Legal
+2026-06-04 08:31:08,004 - medical_report.pdf -> Medical
+2026-06-04 08:31:08,484 - research_report.pdf -> Research
+2026-06-04 08:31:08,660 - resume.pdf -> Resume
+2026-06-04 09:08:27,565 - invoice.pdf -> Finance
+2026-06-04 09:08:27,943 - legal_agreement.pdf -> Legal
+2026-06-04 09:08:28,218 - medical_report.pdf -> Medical
+2026-06-04 09:08:28,774 - research_report.pdf -> Research
+2026-06-04 09:08:28,953 - resume.pdf -> Resume
+2026-06-04 09:08:29,202 - -- BEGIN Twilio API Request --
+2026-06-04 09:08:29,202 - POST Request: https://api.twilio.com/2010-04-01/Accounts/ACa4a59d639e80c3f8bbd1363281b17715/Messages.json
+2026-06-04 09:08:29,202 - Headers:
+2026-06-04 09:08:29,202 - Content-Type : application/x-www-form-urlencoded
+2026-06-04 09:08:29,202 - Accept : application/json
+2026-06-04 09:08:29,202 - User-Agent : twilio-python/9.10.9 (Windows AMD64) Python/3.9.12
+2026-06-04 09:08:29,202 - X-Twilio-Client : python-9.10.9
+2026-06-04 09:08:29,202 - Accept-Charset : utf-8
+2026-06-04 09:08:29,202 - -- END Twilio API Request --
+2026-06-04 09:08:30,075 - Response Status Code: 201
+2026-06-04 09:08:30,080 - Response Headers: {'Content-Type': 'application/json;charset=utf-8', 'Content-Length': '831', 'Connection': 'keep-alive', 'Date': 'Thu, 04 Jun 2026 03:38:28 GMT', 'Twilio-Concurrent-Requests': '1', 'Twilio-Request-Id': 'RQbd42dd631f7f10956fe966028e28d6ce', 'Twilio-Request-Duration': '0.147', 'X-Home-Region': 'us1', 'X-API-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'X-Cache': 'Miss from cloudfront', 'Via': '1.1 f15b8e9ebc32fea6493d93782f122e02.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'DEL51-P5', 'X-Amz-Cf-Id': '71x4PCWoleYNf0h3iBuXriny4CufZje4HU-t7GOYUGK_TeHptpNrtA==', 'X-Powered-By': 'AT-5000', 'X-Shenanigans': 'none', 'Vary': 'Origin'}
