@@ -69,3 +69,51 @@
 2026-06-04 09:08:29,202 - -- END Twilio API Request --
 2026-06-04 09:08:30,075 - Response Status Code: 201
 2026-06-04 09:08:30,080 - Response Headers: {'Content-Type': 'application/json;charset=utf-8', 'Content-Length': '831', 'Connection': 'keep-alive', 'Date': 'Thu, 04 Jun 2026 03:38:28 GMT', 'Twilio-Concurrent-Requests': '1', 'Twilio-Request-Id': 'RQbd42dd631f7f10956fe966028e28d6ce', 'Twilio-Request-Duration': '0.147', 'X-Home-Region': 'us1', 'X-API-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'X-Cache': 'Miss from cloudfront', 'Via': '1.1 f15b8e9ebc32fea6493d93782f122e02.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'DEL51-P5', 'X-Amz-Cf-Id': '71x4PCWoleYNf0h3iBuXriny4CufZje4HU-t7GOYUGK_TeHptpNrtA==', 'X-Powered-By': 'AT-5000', 'X-Shenanigans': 'none', 'Vary': 'Origin'}
+2026-06-04 11:43:31,234 - invoice.pdf -> Finance
+2026-06-04 11:43:31,573 - legal_agreement.pdf -> Legal
+2026-06-04 11:43:31,832 - medical_report.pdf -> Medical
+2026-06-04 11:43:32,327 - research_report.pdf -> Research
+2026-06-04 11:43:32,483 - resume.pdf -> Resume
+2026-06-04 11:43:32,815 - -- BEGIN Twilio API Request --
+2026-06-04 11:43:32,815 - POST Request: https://api.twilio.com/2010-04-01/Accounts/ACa4a59d639e80c3f8bbd1363281b17715/Messages.json
+2026-06-04 11:43:32,815 - Headers:
+2026-06-04 11:43:32,815 - Content-Type : application/x-www-form-urlencoded
+2026-06-04 11:43:32,815 - Accept : application/json
+2026-06-04 11:43:32,815 - User-Agent : twilio-python/9.10.9 (Windows AMD64) Python/3.9.12
+2026-06-04 11:43:32,815 - X-Twilio-Client : python-9.10.9
+2026-06-04 11:43:32,815 - Accept-Charset : utf-8
+2026-06-04 11:43:32,815 - -- END Twilio API Request --
+2026-06-04 11:43:33,504 - Response Status Code: 401
+2026-06-04 11:43:33,504 - Response Headers: {'Content-Type': 'application/json', 'Content-Length': '107', 'Connection': 'keep-alive', 'Date': 'Thu, 04 Jun 2026 06:13:32 GMT', 'X-Twilio-Error-Code': '20003', 'Twilio-Request-Id': 'RQ02ae61c5bba628fc4c4c0bfccdb99452', 'Twilio-Request-Duration': '0.019', 'X-Home-Region': 'us1', 'X-API-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'WWW-Authenticate': 'Basic realm="Twilio API"', 'X-Cache': 'Error from cloudfront', 'Via': '1.1 537340030e8ccef978e104dbba16db16.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'DEL51-P5', 'X-Amz-Cf-Id': 'hurAKbkB_cmT9tdeLogj1WXfOHnXPtw53rvKj9IGYQFy-zcSjF3dcg==', 'X-Powered-By': 'AT-5000', 'X-Shenanigans': 'none', 'Vary': 'Origin'}
+2026-06-04 11:56:41,168 - invoice.pdf -> Finance
+2026-06-04 11:56:41,607 - legal_agreement.pdf -> Legal
+2026-06-04 11:56:42,443 - medical_report.pdf -> Medical
+2026-06-04 11:56:43,010 - research_report.pdf -> Research
+2026-06-04 11:56:43,265 - resume.pdf -> Resume
+2026-06-04 11:56:43,617 - -- BEGIN Twilio API Request --
+2026-06-04 11:56:43,617 - POST Request: https://api.twilio.com/2010-04-01/Accounts/ACa4a59d639e80c3f8bbd1363281b17715/Messages.json
+2026-06-04 11:56:43,617 - Headers:
+2026-06-04 11:56:43,617 - Content-Type : application/x-www-form-urlencoded
+2026-06-04 11:56:43,617 - Accept : application/json
+2026-06-04 11:56:43,617 - User-Agent : twilio-python/9.10.9 (Windows AMD64) Python/3.9.12
+2026-06-04 11:56:43,617 - X-Twilio-Client : python-9.10.9
+2026-06-04 11:56:43,617 - Accept-Charset : utf-8
+2026-06-04 11:56:43,617 - -- END Twilio API Request --
+2026-06-04 11:56:44,550 - Response Status Code: 401
+2026-06-04 11:56:44,550 - Response Headers: {'Content-Type': 'application/json', 'Content-Length': '107', 'Connection': 'keep-alive', 'Date': 'Thu, 04 Jun 2026 06:26:43 GMT', 'X-Twilio-Error-Code': '20003', 'Twilio-Request-Id': 'RQa0b008ba813132b47bdd1e98063b5430', 'Twilio-Request-Duration': '0.018', 'X-Home-Region': 'us1', 'X-API-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'WWW-Authenticate': 'Basic realm="Twilio API"', 'X-Cache': 'Error from cloudfront', 'Via': '1.1 079f7c20a961d5d8ad22a8be04557d16.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'DEL51-P5', 'X-Amz-Cf-Id': 'ArhxduPRvjxfbYEbCadL2_Oy6THC6ycd0N9bGfUZh17yIRSEQe3M6Q==', 'X-Powered-By': 'AT-5000', 'X-Shenanigans': 'none', 'Vary': 'Origin'}
+2026-06-04 12:00:51,996 - invoice.pdf -> Finance
+2026-06-04 12:00:52,344 - legal_agreement.pdf -> Legal
+2026-06-04 12:00:52,617 - medical_report.pdf -> Medical
+2026-06-04 12:00:53,146 - research_report.pdf -> Research
+2026-06-04 12:00:53,326 - resume.pdf -> Resume
+2026-06-04 12:00:53,527 - -- BEGIN Twilio API Request --
+2026-06-04 12:00:53,527 - POST Request: https://api.twilio.com/2010-04-01/Accounts/ACa4a59d639e80c3f8bbd1363281b17715/Messages.json
+2026-06-04 12:00:53,527 - Headers:
+2026-06-04 12:00:53,527 - Content-Type : application/x-www-form-urlencoded
+2026-06-04 12:00:53,527 - Accept : application/json
+2026-06-04 12:00:53,527 - User-Agent : twilio-python/9.10.9 (Windows AMD64) Python/3.9.12
+2026-06-04 12:00:53,540 - X-Twilio-Client : python-9.10.9
+2026-06-04 12:00:53,540 - Accept-Charset : utf-8
+2026-06-04 12:00:53,540 - -- END Twilio API Request --
+2026-06-04 12:00:54,377 - Response Status Code: 201
+2026-06-04 12:00:54,377 - Response Headers: {'Content-Type': 'application/json;charset=utf-8', 'Content-Length': '807', 'Connection': 'keep-alive', 'Date': 'Thu, 04 Jun 2026 06:30:53 GMT', 'Twilio-Concurrent-Requests': '1', 'Twilio-Request-Id': 'RQeb2a0adc0e7198b53ee1fbcf4354cd9c', 'Twilio-Request-Duration': '0.173', 'X-Home-Region': 'us1', 'X-API-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'X-Cache': 'Miss from cloudfront', 'Via': '1.1 93fcc80e2bee004e8dc8b0fa4432ff7c.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'DEL51-P5', 'X-Amz-Cf-Id': '3PAQm9Iy9kt2sX1O98FJUCA65Fts1EN5MhWbKtYDwGixCPX13qxI1g==', 'X-Powered-By': 'AT-5000', 'X-Shenanigans': 'none', 'Vary': 'Origin'}
